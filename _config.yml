@@ -1,0 +1,75 @@
+theme: jekyll-theme-chirpy
+lang: en
+timezone: Europe/Budapest
+title: Local LLM
+theme_mode: dark
+description: Notes on setting up a local AI development environment on a desktop PC.
+url: "https://dlaszlo.github.io"
+baseurl: "/localllm"
+repository: dlaszlo/localllm
+github:
+  username: dlaszlo
+social:
+  name: dlaszlo
+  links:
+    - https://github.com/dlaszlo
+toc: true
+assets:
+  self_host:
+    enabled: true
+pwa:
+  enabled: false
+actions:
+  edit_post:
+    enabled: false
+kramdown:
+  footnote_backlink: "&#8617;&#xfe0e;"
+  syntax_highlighter: rouge
+  syntax_highlighter_opts: # Rouge Options › https://github.com/jneen/rouge#full-options
+    css_class: highlight
+    # default_lang: console
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
+
+collections:
+  guides:
+    output: true
+    sort_by: step
+
+defaults:
+  - scope:
+      path: ""
+      type: guides
+    values:
+      layout: post
+      comments: false
+      toc: true
+
+sass:
+  style: compressed
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore:
+    envs: [development]
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - tools
+  - README.md
+  - LICENSE
+  - purgecss.js
+  - "*.config.js"
+  - "package*.json"

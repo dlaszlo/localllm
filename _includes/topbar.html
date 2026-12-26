@@ -1,0 +1,23 @@
+<header id="topbar-wrapper" class="flex-shrink-0">
+  <div id="topbar" class="d-flex align-items-center h-100">
+    {% if page.layout == 'home' %}<h1 class="my-0 me-auto">{% endif %}
+    <a id="topbar-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    {% if page.layout == 'home' %}</h1>{% endif %}
+    <button type="button" id="search-trigger" class="btn btn-link" aria-label="Search">
+      <i class="fas fa-search fa-fw"></i>
+    </button>
+    <search id="search" class="align-items-center">
+      <input
+        class="form-control"
+        id="search-input"
+        type="search"
+        aria-label="Search"
+        autocomplete="off"
+        placeholder="{{ site.data.locales[include.lang].search.hint | capitalize }}..."
+      >
+    </search>
+    <button type="button" class="btn btn-link text-decoration-none" id="search-cancel">
+      {{- site.data.locales[include.lang].search.cancel -}}
+    </button>
+  </div>
+</header>
